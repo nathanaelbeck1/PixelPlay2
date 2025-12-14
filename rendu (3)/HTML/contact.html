@@ -1,0 +1,106 @@
+<!--Nathanael-->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact</title>
+    <link rel="stylesheet" href="styles/style.css"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=search" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+    <div>
+        <a href="../index.html" class="brand">
+            <h1>PixelPlay</h1>
+        </a>
+        <a href="miniJeu.html" class="easterEgg">
+            <span class="material-symbols-outlined">sports_esports</span>
+        </a>
+    </div>
+    <nav>
+        <a href="../index.html">Accueil</a>
+        <a href="decouvrir.html">Découvrir</a>
+        <a href="classement.html">Classement</a>
+        <a href="soumettreUnJeu.html">Soumettre un jeu</a>
+    </nav>
+    <div class="droite">
+        <a href="javascript:void(0);" class="searchIcon">
+            <span class="material-symbols-outlined">search</span>
+        </a>
+        <div class="searchContainer">
+            <input type="text" placeholder="Rechercher un jeu..." id="siteSearch">
+            <button class="searchBtn">OK</button>
+        </div>
+        <a href="login.html" class="loginCSS">Se connecter</a>
+    </div>
+</header>
+<section class="contactHero">
+    <h1>Contactez PixelPlay</h1>
+    <p>Une question, un bug, une suggestion ? Nous sommes à votre écoute.</p>
+</section>
+<section class="contactPage">
+    <div class="contactContainer">
+        <h2>Nous écrire</h2>
+        <form class="contactForm">
+
+            <div class="formRow">
+                <div class="formGroup">
+                    <label for="name">Nom / Pseudo <span class="req">*</span></label>
+                    <input type="text" id="name" placeholder="Ex. Pseudo1234" required>
+                </div>
+
+                <div class="formGroup">
+                    <label for="email">E-mail <span class="req">*</span></label>
+                    <input type="email" id="email" placeholder="ton.email@example.com" required>
+                </div>
+            </div>
+
+            <div class="formGroup">
+                <label for="subject">Sujet <span class="req">*</span></label>
+                <input type="text" id="subject" placeholder="Ex. Problème avec la page Classement" required>
+            </div>
+
+            <div class="formGroup">
+                <label for="message">Message <span class="req">*</span></label>
+                <textarea id="message" rows="6" placeholder="Explique-nous ton problème ou ta suggestion..." required></textarea>
+            </div>
+
+            <button type="submit" class="contactBtn">Envoyer</button>
+        </form>
+    </div>
+</section>
+<footer class="footer">
+    <div class="footerContainer">
+        <div class="footerLogo">
+            <h2>PixelPlay</h2>
+            <p>Découvre et partage les meilleurs jeux indépendants.</p>
+        </div>
+        <div class="footerLinks">
+            <h3>Liens utiles</h3>
+            <a href="../index.html">Accueil</a>
+            <a href="decouvrir.html">Découvrir</a>
+            <a href="soumettreUnJeu.html">Soumettre un jeu</a>
+            <a href="classement.html">Classement</a>
+        </div>
+        <div class="footerSocial">
+            <h3>Réseaux sociaux</h3>
+            <a href="#">Twitter</a>
+            <a href="#">Discord</a>
+            <a href="#">YouTube</a>
+        </div>
+        <div class="footerContact">
+            <h3>Contact</h3>
+            <a href="contact.html">Nous écrire</a>
+            <a href="mentionsLegales.html">Mentions légales</a>
+            <a href="credits.html">Crédits</a>
+        </div>
+    </div>
+    <div class="footerBottom">
+        <p>© 2025 PixelPlay. Tous droits réservés.</p>
+    </div>
+</footer>
+<script src="JS/Search.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!--Nathanael-->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Créer un compte</title>
+    <link rel="stylesheet" href="styles/style.css"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+    <div>
+        <a href="../index.html" class="brand">
+            <h1>PixelPlay</h1>
+        </a>
+        <a href="miniJeu.html" class="easterEgg">
+            <span class="material-symbols-outlined">sports_esports</span>
+        </a>
+    </div>
+    <nav>
+        <a href="../index.html">Accueil</a>
+        <a href="decouvrir.html">Découvrir</a>
+        <a href="classement.html">Classement</a>
+        <a href="soumettreUnJeu.html">Soumettre un jeu</a>
+    </nav>
+    <div class="droite">
+        <a href="javascript:void(0);" class="searchIcon">
+            <span class="material-symbols-outlined">search</span>
+        </a>
+        <div class="searchContainer">
+            <input type="text" placeholder="Rechercher un jeu..." id="siteSearch">
+            <button class="searchBtn">OK</button>
+        </div>
+        <a href="login.html" class="loginCSS">Se connecter</a>
+    </div>
+</header>
+<section class="loginSection">
+    <div class="loginCard createCard">
+        <h2>Créer un compte</h2>
+        <p>Rejoins PixelPlay et partage tes jeux !</p>
+        <form class="loginForm">
+            <div class="formGroup">
+                <label>Adresse email <span class="req">*</span></label>
+                <input type="email" required>
+            </div>
+            <div class="formGroup">
+                <label>Nom d’utilisateur <span class="req">*</span></label>
+                <input type="text" required>
+            </div>
+            <div class="formGroup">
+                <label>Mot de passe <span class="req">*</span></label>
+                <input type="password" required>
+            </div>
+            <div class="formGroup">
+                <label>Confirmer le mot de passe <span class="req">*</span></label>
+                <input type="password" required>
+            </div>
+            <div class="formGroup checkboxGroup">
+                <label class="checkboxLabel">
+                    <span>J’accepte les conditions d’utilisation</span>
+                    <input type="checkbox" required>
+                </label>
+            </div>
+            <button type="submit" class="loginButton">Créer le compte</button>
+            <div class="loginHint">
+                <p>Déjà un compte ? <a href="login.html">Se connecter</a></p>
+            </div>
+        </form>
+    </div>
+</section>
+<footer class="footer">
+    <div class="footerContainer">
+        <div class="footerLogo">
+            <h2>PixelPlay</h2>
+            <p>Découvre et partage les meilleurs jeux indépendants.</p>
+        </div>
+        <div class="footerLinks">
+            <h3>Liens utiles</h3>
+            <a href="../index.html">Accueil</a>
+            <a href="decouvrir.html">Découvrir</a>
+            <a href="soumettreUnJeu.html">Soumettre un jeu</a>
+            <a href="classement.html">Classement</a>
+        </div>
+        <div class="footerSocial">
+            <h3>Réseaux sociaux</h3>
+            <a href="#">Twitter</a>
+            <a href="#">Discord</a>
+            <a href="#">YouTube</a>
+        </div>
+        <div class="footerContact">
+            <h3>Contact</h3>
+            <a href="contact.html">Nous écrire</a>
+            <a href="mentionsLegales.html">Mentions légales</a>
+            <a href="credits.html">Crédits</a>
+        </div>
+    </div>
+    <div class="footerBottom">
+        <p>© 2025 PixelPlay. Tous droits réservés.</p>
+    </div>
+</footer>
+<script src="JS/Search.js"></script>
+</body>
+</html>

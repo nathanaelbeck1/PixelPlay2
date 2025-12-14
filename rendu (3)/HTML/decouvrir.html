@@ -1,0 +1,414 @@
+<!--Nathanael-->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Découvrir</title>
+    <link rel="stylesheet" href="styles/style.css"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=search" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+    <div>
+        <a href="../index.html" class="brand">
+            <h1>PixelPlay</h1>
+        </a>
+        <a href="miniJeu.html" class="easterEgg">
+            <span class="material-symbols-outlined">sports_esports</span>
+        </a>
+    </div>
+    <nav>
+        <a href="../index.html">Accueil</a>
+        <a href="decouvrir.html">Découvrir</a>
+        <a href="classement.html">Classement</a>
+        <a href="soumettreUnJeu.html">Soumettre un jeu</a>
+    </nav>
+    <div class="droite">
+        <a href="javascript:void(0);" class="searchIcon">
+            <span class="material-symbols-outlined">search</span>
+        </a>
+        <div class="searchContainer">
+            <input type="text" placeholder="Rechercher un jeu..." id="siteSearch">
+            <button class="searchBtn">OK</button>
+        </div>
+        <a href="login.html" class="loginCSS">Se connecter</a>
+    </div>
+</header>
+<section class="discoverHeader">
+    <h1>Découvre les meilleurs jeux indépendants</h1>
+    <p>Filtre par genre, note ou plateforme pour trouver ton prochain jeu !</p>
+</section>
+<div class="discoverFilters">
+    <input type="text" placeholder="Rechercher un jeu..." />
+    <select>
+        <option>Tous les genres</option>
+        <option>Rogue-like</option>
+        <option>Metroidvania</option>
+        <option>Plateformer</option>
+        <option>Action</option>
+        <option>Action RPG</option>
+        <option>RPG</option>
+        <option>Aventure</option>
+        <option>Aventure narrative</option>
+        <option>Puzzle</option>
+        <option>Exploration</option>
+        <option>Simulation</option>
+        <option>Construction</option>
+        <option>Gestion</option>
+        <option>Deckbuilder</option>
+        <option>Survival / Craft</option>
+        <option>Horreur</option>
+    </select>
+    <select>
+        <option>Toutes les notes</option>
+        <option>⭐ 4 et plus</option>
+        <option>⭐ 3 et plus</option>
+        <option>⭐ 2 et plus</option>
+    </select>
+</div>
+<section class="discoverGrid">
+    <div class="gameCard">
+        <img src="images/isaac.jpeg" alt="The Binding Of Isaac" title="The Binding Of Isaac">
+        <h3>The Binding Of Isaac</h3>
+        <p>⭐ 4.9 / 5</p>
+        <div class="tags">
+            <span class="tag-sm">Rogue-like</span>
+            <span class="tag-sm">Action</span>
+            <span class="tag-sm">PC</span>
+            <span class="tag-sm">Switch</span>
+        </div>
+        <div class="starRating">
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+        </div>
+    </div>
+    <div class="gameCard">
+        <img src="images/outerwilds2.jpeg" alt="OuterWilds" title="OuterWilds">
+        <h3>Outer Wilds</h3>
+        <p>⭐ 4.9 / 5</p>
+        <div class="tags">
+            <span class="tag-sm">Exploration</span>
+            <span class="tag-sm">Aventure</span>
+            <span class="tag-sm">PC</span>
+            <span class="tag-sm">Xbox</span>
+            <span class="tag-sm">PS4</span>
+        </div>
+        <div class="starRating">
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+        </div>
+    </div>
+    <div class="gameCard">
+        <img src="images/Hades2.jpeg" alt="Hades 2" title="Hades 2">
+        <h3>Hades 2</h3>
+        <p>⭐ 4.8 / 5</p>
+        <div class="tags">
+            <span class="tag-sm">Rogue-like</span>
+            <span class="tag-sm">Action RPG</span>
+            <span class="tag-sm">PC</span>
+            <span class="tag-sm">Switch</span>
+            <span class="tag-sm">PS5</span>
+        </div>
+        <div class="starRating">
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+        </div>
+    </div>
+    <div class="gameCard">
+        <img src="images/blueprince.jpg" alt="Blueprince" title="Blueprince">
+        <h3>Blue Prince</h3>
+        <p>⭐ 4.8 / 5</p>
+        <div class="tags">
+            <span class="tag-sm">Puzzle</span>
+            <span class="tag-sm">Exploration</span>
+            <span class="tag-sm">PC</span>
+        </div>
+        <div class="starRating">
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+        </div>
+    </div>
+    <div class="gameCard">
+        <img src="images/HK.jpeg" alt="Hollow Knight">
+        <h3>Hollow Knight</h3>
+        <p>⭐ 4.8 / 5</p>
+        <div class="tags">
+            <span class="tag-sm">Metroidvania</span>
+            <span class="tag-sm">Action</span>
+            <span class="tag-sm">PC</span>
+            <span class="tag-sm">Switch</span>
+        </div>
+        <div class="starRating">
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+        </div>
+    </div>
+    <div class="gameCard">
+        <img src="images/LittleNightmares12.jpg" alt="Little Nightmare" title="Little Nightmare">
+        <h3>Little Nighmare</h3>
+        <p>⭐ 4.7 / 5</p>
+        <div class="tags">
+            <span class="tag-sm">Horreur</span>
+            <span class="tag-sm">Aventure</span>
+            <span class="tag-sm">PC</span>
+            <span class="tag-sm">PS4</span>
+            <span class="tag-sm">Switch</span>
+        </div>
+        <div class="starRating">
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+        </div>
+    </div>
+    <div class="gameCard">
+        <img src="images/clairObscur2.jpg" alt="Clair Obscur: Expedition 33" title="Clair Obscur: Expedition 33">
+        <h3>Clair Obscur: Expedition 33</h3>
+        <p>⭐ 4.7 / 5</p>
+        <div class="tags">
+            <span class="tag-sm">RPG</span>
+            <span class="tag-sm">Tour par tour</span>
+            <span class="tag-sm">Narratif</span>
+            <span class="tag-sm">PC</span>
+            <span class="tag-sm">PS5</span>
+            <span class="tag-sm">Xbox</span>
+        </div>
+        <div class="starRating">
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+        </div>
+    </div>
+    <div class="gameCard">
+        <img src="images/inscryption.jpg" alt="inscryption" title="inscryption">
+        <h3>Inscryption</h3>
+        <p>⭐ 4.7 / 5</p>
+        <div class="tags">
+            <span class="tag-sm">Deckbuilder</span>
+            <span class="tag-sm">Rogue-like</span>
+            <span class="tag-sm">Horreur</span>
+            <span class="tag-sm">PC</span>
+            <span class="tag-sm">PS4</span>
+            <span class="tag-sm">Switch</span>
+        </div>
+        <div class="starRating">
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+        </div>
+    </div>
+    <div class="gameCard">
+        <img src="images/stardewValley2.jpg" alt="Stardey Valley" title="Stardey Valley">
+        <h3>Stardey Valley</h3>
+        <p>⭐ 4.7 / 5</p>
+        <div class="tags">
+            <span class="tag-sm">Simulation</span>
+            <span class="tag-sm">RPG</span>
+            <span class="tag-sm">PC</span>
+            <span class="tag-sm">Switch</span>
+            <span class="tag-sm">Mobile</span>
+        </div>
+        <div class="starRating">
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+        </div>
+    </div>
+    <div class="gameCard">
+        <img src="images/hades.jpeg" alt="Hades" title="Hades">
+        <h3>Hades</h3>
+        <p>⭐ 4.7 / 5</p>
+        <div class="tags">
+            <span class="tag-sm">Rogue-like</span>
+            <span class="tag-sm">Action RPG</span>
+            <span class="tag-sm">PC</span>
+            <span class="tag-sm">Switch</span>
+            <span class="tag-sm">PS5</span>
+        </div>
+        <div class="starRating">
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+        </div>
+    </div>
+    <div class="gameCard">
+        <img src="images/Return_of_the_Obra_Dinn.jpeg" alt="Return of the Obra Dinn" title="Return of the Obra Dinn">
+        <h3>Return of the Obra Dinn</h3>
+        <p>⭐ 4.6 / 5</p>
+        <div class="tags">
+            <span class="tag-sm">Narratif</span>
+            <span class="tag-sm">Exploration</span>
+            <span class="tag-sm">PC</span>
+        </div>
+        <div class="starRating">
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+        </div>
+    </div>
+    <div class="gameCard">
+        <img src="images/littlenightmares2.jpg" alt="Little Nightmare 2" title="Little Nightmare 2">
+        <h3>Little Nighmare 2</h3>
+        <p>⭐ 4.6 / 5</p>
+        <div class="tags">
+            <span class="tag-sm">Horreur</span>
+            <span class="tag-sm">Aventure</span>
+            <span class="tag-sm">PC</span>
+            <span class="tag-sm">PS4</span>
+            <span class="tag-sm">Switch</span>
+        </div>
+        <div class="starRating">
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+        </div>
+    </div>
+    <div class="gameCard">
+        <img src="images/tunic.jpeg" alt="tunic" title="tunic">
+        <h3>Tunic</h3>
+        <p>⭐ 4.6 / 5</p>
+        <div class="tags">
+            <span class="tag-sm">Action-aventure</span>
+            <span class="tag-sm">Puzzle</span>
+            <span class="tag-sm">Isométrique</span>
+            <span class="tag-sm">PC</span>
+            <span class="tag-sm">Xbox</span>
+            <span class="tag-sm">PS4</span>
+            <span class="tag-sm">Switch</span>
+        </div>
+        <div class="starRating">
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+        </div>
+    </div>
+    <div class="gameCard">
+        <img src="images/Celeste2.jpg" alt="Celeste">
+        <h3>Celeste</h3>
+        <p>⭐ 4.6 / 5</p>
+        <div class="tags">
+            <span class="tag-sm">Plateformer</span>
+            <span class="tag-sm">Difficulté</span>
+            <span class="tag-sm">PC</span>
+            <span class="tag-sm">Switch</span>
+            <span class="tag-sm">PS4</span>
+        </div>
+        <div class="starRating">
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+        </div>
+    </div>
+    <div class="gameCard">
+        <img src="images/Silksong2.jpeg" alt="Hollow Knight Silksong">
+        <h3>Hollow Knight: Silksong</h3>
+        <p>⭐ 4.6 / 5</p>
+        <div class="tags">
+            <span class="tag-sm">Metroidvania</span>
+            <span class="tag-sm">Action</span>
+            <span class="tag-sm">PC</span>
+            <span class="tag-sm">Switch</span>
+        </div>
+        <div class="starRating">
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+        </div>
+    </div>
+    <div class="gameCard">
+        <img src="images/katanaZERO.jpg" alt="Katana ZERO" title="Katana ZERO">
+        <h3>Katana ZERO</h3>
+        <p>⭐ 4.6 / 5</p>
+        <div class="tags">
+            <span class="tag-sm">Action</span>
+            <span class="tag-sm">Plateformer</span>
+            <span class="tag-sm">Neo-noir</span>
+            <span class="tag-sm">PC</span>
+            <span class="tag-sm">Switch</span>
+            <span class="tag-sm">Xbox</span>
+        </div>
+        <div class="starRating">
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+        </div>
+    </div>
+</section>
+<div class="discoverPagination">
+    <a href="decouvrir3.html">◀ Précédent</a>
+    <a href="decouvrir.html">1</a>
+    <a href="decouvrir2.html">2</a>
+    <a href="decouvrir3.html">3</a>
+    <a href="decouvrir2.html">Suivant ▶</a>
+</div>
+<footer class="footer">
+    <div class="footerContainer">
+        <div class="footerLogo">
+            <h2>PixelPlay</h2>
+            <p>Découvre et partage les meilleurs jeux indépendants.</p>
+        </div>
+        <div class="footerLinks">
+            <h3>Liens utiles</h3>
+            <a href="../index.html">Accueil</a>
+            <a href="decouvrir.html">Découvrir</a>
+            <a href="soumettreUnJeu.html">Soumettre un jeu</a>
+            <a href="classement.html">Classement</a>
+        </div>
+        <div class="footerSocial">
+            <h3>Réseaux sociaux</h3>
+            <a href="#">Twitter</a>
+            <a href="#">Discord</a>
+            <a href="#">YouTube</a>
+        </div>
+        <div class="footerContact">
+            <h3>Contact</h3>
+            <a href="contact.html">Nous écrire</a>
+            <a href="mentionsLegales.html">Mentions légales</a>
+            <a href="credits.html">Crédits</a>
+        </div>
+    </div>
+    <div class="footerBottom">
+        <p>© 2025 PixelPlay. Tous droits réservés.</p>
+    </div>
+</footer>
+<script src="JS/Search.js"></script>
+</body>
+</html>

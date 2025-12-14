@@ -1,0 +1,120 @@
+<!--Nathanael-->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Accueil</title>
+    <link rel="stylesheet" href="HTML/styles/style.css"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=search" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+    <div>
+    <a href="index.html" class="brand">
+        <h1>PixelPlay</h1>
+    </a>
+    <a href="HTML/miniJeu.html" class="easterEgg">
+        <span class="material-symbols-outlined">sports_esports</span>
+    </a>
+    </div>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="HTML/decouvrir.html">Découvrir</a>
+        <a href="HTML/classement.html">Classement</a>
+        <a href="HTML/soumettreUnJeu.html">Soumettre un jeu</a>
+    </nav>
+    <div class="droite">
+        <a href="javascript:void(0);" class="searchIcon">
+            <span class="material-symbols-outlined">search</span>
+        </a>
+        <div class="searchContainer">
+            <input type="text" placeholder="Rechercher un jeu..." id="siteSearch">
+            <button class="searchBtn">OK</button>
+        </div>
+        <a href="HTML/login.html" class="loginCSS">Se connecter</a>
+    </div>
+</header>
+<section class="indexDecouvrir">
+    <div>
+        <h1>Bienvenue sur <span class="policePixel">PixelPlay</span></h1>
+        <p>Découvre, partage et classe les meilleurs jeux indépendants !</p>
+        <a href="HTML/decouvrir.html" class="indexDecbouton">Découvrir les jeux</a>
+    </div>
+</section>
+<section class="indexJeux4">
+    <h2>Le classement des jeux</h2>
+    <div class="indexGrid">
+        <div class="gameCard">
+            <div class="rankBadge gold">1</div>
+            <img src="HTML/images/isaac.jpeg" alt="The Binding of Isaac" title="The Binding of Isaac">
+            <h3>The Binding of Isaac</h3>
+            <p>⭐ 4.9 / 5</p>
+        </div>
+        <div class="gameCard">
+            <div class="rankBadge silver">2</div>
+            <img src="HTML/images/outerwilds2.jpeg" alt="Outer Wilds" title="Outer Wilds">
+            <h3>Outer Wilds</h3>
+            <p>⭐ 4.9 / 5</p>
+        </div>
+        <div class="gameCard">
+            <div class="rankBadge bronze">3</div>
+            <img src="HTML/images/Hades2.jpeg" alt="Hadès 2" title="Hadès 2">
+            <h3>Hadès 2</h3>
+            <p>⭐ 4.8 / 5</p>
+        </div>
+        <div class="gameCard">
+            <div class="rankBadge normal">4</div>
+            <img src="HTML/images/blueprince.jpg" alt="Blue Prince" title="Blue Prince">
+            <h3>Blue Prince</h3>
+            <p>⭐ 4.8 / 5</p>
+        </div>
+    </div>
+    <a href="HTML/classement.html" class="indexClasbouton">Classement complet</a>
+</section>
+<section class="indexSoumettre">
+    <div class="soumettreContainer">
+        <div class="soumettreImage">
+            <img src="HTML/images/imageDev.jpeg" alt="Soumettre un jeu">
+        </div>
+        <div class="soumettreTexte">
+            <h2>Tu es développeur ?</h2>
+            <p>Partage ton jeu pour qu'il apparaissance dans la section Découvrir et Classement !</p>
+            <a href="HTML/soumettreUnJeu.html" class="soumettreBouton">Soumettre un jeu</a>
+        </div>
+    </div>
+</section>
+<footer class="footer">
+    <div class="footerContainer">
+        <div class="footerLogo">
+            <h2>PixelPlay</h2>
+            <p>Découvre et partage les meilleurs jeux indépendants.</p>
+        </div>
+        <div class="footerLinks">
+            <h3>Liens utiles</h3>
+            <a href="index.html">Accueil</a>
+            <a href="HTML/decouvrir.html">Découvrir</a>
+            <a href="HTML/soumettreUnJeu.html">Soumettre un jeu</a>
+            <a href="HTML/classement.html">Classement</a>
+        </div>
+        <div class="footerSocial">
+            <h3>Réseaux sociaux</h3>
+            <a href="#">Twitter</a>
+            <a href="#">Discord</a>
+            <a href="#">YouTube</a>
+        </div>
+        <div class="footerContact">
+            <h3>Contact</h3>
+            <a href="HTML/contact.html">Nous écrire</a>
+            <a href="HTML/mentionsLegales.html">Mentions légales</a>
+            <a href="HTML/credits.html">Crédits</a>
+        </div>
+    </div>
+    <div class="footerBottom">
+        <p>© 2025 PixelPlay. Tous droits réservés.</p>
+    </div>
+</footer>
+<script src="HTML/JS/Search.js"></script>
+</body>
+</html>
